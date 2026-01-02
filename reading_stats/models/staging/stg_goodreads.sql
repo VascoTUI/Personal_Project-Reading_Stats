@@ -6,15 +6,15 @@ with source as (
 
 cleaned as (
     select
-        -- Generate a surrogate key using md5 hash of title+author
-        md5(title || author) as book_id,
         title,
         author,
+        rating,
+        -- Generate a surrogate key using md5 hash of title+author
+        md5(title || author) as book_id,
         -- Ensure pages is a number, default to 0 if null
         coalesce(pages, 0) as pages,
         -- Parse the date (Adjust format if your scrape differs)
-        try_strptime(date_read, '%b %d, %Y') as date_read,
-        rating
+        try_strptime(date_read, '%b %d, %Y') as date_read
     from source
     where title is not null
 )

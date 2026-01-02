@@ -1,4 +1,4 @@
 name: reading_db
 type: duckdb
-options:  
+options:
   filename: ../../../reading.duckdb

@@ -1,0 +1,9 @@
+# Ignore the visualization layer (Evidence)
+my_dashboard/
+
+# Ignore the dbt packages (external code)
+reading_stats/dbt_packages/
+reading_stats/target/
+
+# Ignore VEnv
+.venv/

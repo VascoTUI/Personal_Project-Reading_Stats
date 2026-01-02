@@ -26,60 +26,72 @@ print(f"Starting extraction for User {USER_ID}...")
 while True:
     print(f"Scraping page {page}...")
     params = {
-        'shelf': SHELF,
-        'per_page': 100,
-        'page': page,
-        'print': True # Returns a cleaner print-friendly version
+        "shelf": SHELF,
+        "per_page": 100,
+        "page": page,
+        "print": True,  # Returns a cleaner print-friendly version
     }
-    
+
     response = requests.get(BASE_URL, headers=headers, params=params)
-    
+
     if response.status_code != 200:
         print("Error fetching page")
         break
-        
-    soup = BeautifulSoup(response.content, 'lxml')
-    
+
+    soup = BeautifulSoup(response.content, "lxml")
+
     # Goodreads table rows have class "bookalike"
-    rows = soup.find_all('tr', class_='bookalike')
-    
+    rows = soup.find_all("tr", class_="bookalike")
+
     if not rows:
         print("No more books found.")
         break
-        
+
     for row in rows:
         try:
             # Extract basic data using CSS selectors
-            title = row.find('td', class_='field title').find('a').text.strip()
-            author = row.find('td', class_='field author').find('a').text.strip()
-            
+            title = row.find("td", class_="field title").find("a").text.strip()
+            author = row.find("td", class_="field author").find("a").text.strip()
+
             # Extract page count (needs regex cleaning)
-            pages_text = row.find('td', class_='field num_pages').text.strip()
-            pages = int(re.search(r'\d+', pages_text).group()) if re.search(r'\d+', pages_text) else 0
-            
+            pages_text = row.find("td", class_="field num_pages").text.strip()
+            pages = (
+                int(re.search(r"\d+", pages_text).group())
+                if re.search(r"\d+", pages_text)
+                else 0
+            )
+
             # Extract Rating (User's rating)
-            rating_stars = row.find('td', class_='field rating').find_all('span', class_='staticStar p10')
-            rating = len(rating_stars) 
-            
+            rating_stars = row.find("td", class_="field rating").find_all(
+                "span", class_="staticStar p10"
+            )
+            rating = len(rating_stars)
+
             # Extract Date Read
-            date_text = row.find('td', class_='field date_read').find('span', class_='date_read_value')
+            date_text = row.find("td", class_="field date_read").find(
+                "span", class_="date_read_value"
+            )
             date_read = date_text.text.strip() if date_text else None
 
-            books.append({
-                "title": title,
-                "author": author,
-                "pages": pages,
-                "rating": rating,
-                "date_read": date_read
-            })
+            books.append(
+                {
+                    "title": title,
+                    "author": author,
+                    "pages": pages,
+                    "rating": rating,
+                    "date_read": date_read,
+                }
+            )
         except AttributeError:
             continue
-            
+
     page += 1
-    time.sleep(1) # Be polite to the server
+    time.sleep(1)  # Be polite to the server
 
 # Save to CSV
 df = pd.DataFrame(books)
-seeds_path = os.path.join(project_root, "reading_stats", "seeds", "goodreads_history.csv")
+seeds_path = os.path.join(
+    project_root, "reading_stats", "seeds", "goodreads_history.csv"
+)
 df.to_csv(seeds_path, index=False)
 print(f"Success! Extracted {len(df)} books to {seeds_path}")

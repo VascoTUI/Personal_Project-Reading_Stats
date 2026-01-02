@@ -25,11 +25,11 @@ order by read_year desc
 ## 📚 Digital Bookshelf
 
 ```sql library
-select 
-    title, 
-    author, 
-    genre, 
-    cover_url 
+select
+    title,
+    author,
+    genre,
+    cover_url
 from reading_db.library_enriched
 where cover_url != ''
 order by date_read desc

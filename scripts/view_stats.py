@@ -1,5 +1,4 @@
 import duckdb
-import pandas as pd
 import os
 
 # 1. Connect to the DB (Navigate up from scripts folder)
@@ -11,13 +10,13 @@ con = duckdb.connect(db_path)
 
 # 3. Query
 query = """
-    SELECT 
-        read_year, 
-        books_read, 
-        avg_pages_per_book, 
+    SELECT
+        read_year,
+        books_read,
+        avg_pages_per_book,
         massive_book_pct,
         avg_rating
-    FROM reading_trends 
+    FROM reading_trends
     ORDER BY read_year DESC
 """
 

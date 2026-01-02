@@ -1,0 +1,18 @@
+[sqlfluff]
+# 1. The Dialect (The missing piece)
+dialect = duckdb
+
+# 2. The Templater
+# We use 'dbt' so it understands {{ ref('my_model') }}
+templater = dbt
+
+# 3. Exclude the Dashboard for now
+# Evidence.dev SQL files often don't follow strict dbt standards.
+# Let's ignore them to keep the noise down.
+exclude_rules = L031
+ignore = parsing
+
+[sqlfluff:templater:dbt]
+project_dir = ./reading_stats
+# profiles_dir = ./reading_stats
+target = local
