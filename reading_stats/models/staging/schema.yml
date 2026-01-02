@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_goodreads
+    description: "Cleaned and parsed Goodreads export data."
+    columns:
+      - name: book_id
+        description: "Unique identifier hash (MD5 of Title + Author)."
+        tests:
+          - unique
+          - not_null
+
+      - name: title
+        tests:
+          - not_null
+
+      - name: rating
+        description: "User rating from 0 (Unrated) to 5."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [0, 1, 2, 3, 4, 5]
+              quote: false

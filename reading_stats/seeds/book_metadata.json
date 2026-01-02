@@ -1,0 +1,188 @@
+{
+    "The Fault in Our Stars_Green, John": {
+        "title": "The Fault in Our Stars",
+        "author": "Green, John",
+        "genre": "Young Adult Fiction",
+        "cover_url": "http://books.google.com/books/content?id=Qk8n0olOX5MC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Zen and the Art of Motorcycle Maintenance: An Inquiry Into Values\n        (Phaedrus, #1)_Pirsig, Robert M.": {
+        "title": "Zen and the Art of Motorcycle Maintenance: An Inquiry Into Values\n        (Phaedrus, #1)",
+        "author": "Pirsig, Robert M.",
+        "genre": "Uncategorized",
+        "cover_url": "http://books.google.com/books/content?id=BNW9zQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Algorithms to Live By: The Computer Science of Human Decisions_Christian, Brian": {
+        "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+        "author": "Christian, Brian",
+        "genre": "Science",
+        "cover_url": "http://books.google.com/books/content?id=yvaLCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life_Manson, Mark": {
+        "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
+        "author": "Manson, Mark",
+        "genre": "Humor",
+        "cover_url": "http://books.google.com/books/content?id=yng_CwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Man's Search for Meaning_Frankl, Viktor E.": {
+        "title": "Man's Search for Meaning",
+        "author": "Frankl, Viktor E.",
+        "genre": "Biography & Autobiography",
+        "cover_url": "http://books.google.com/books/content?id=W3q8R4dRZTwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Fahrenheit 451_Bradbury, Ray": {
+        "title": "Fahrenheit 451",
+        "author": "Bradbury, Ray",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=OYtkbGl2j0sC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Master and Margarita_Bulgakov, Mikhail": {
+        "title": "The Master and Margarita",
+        "author": "Bulgakov, Mikhail",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=6gp8AAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Shoe Dog: A Memoir by the Creator of Nike_Knight, Phil": {
+        "title": "Shoe Dog: A Memoir by the Creator of Nike",
+        "author": "Knight, Phil",
+        "genre": "Biography & Autobiography",
+        "cover_url": "http://books.google.com/books/content?id=wO3PCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "When Breath Becomes Air_Kalanithi, Paul": {
+        "title": "When Breath Becomes Air",
+        "author": "Kalanithi, Paul",
+        "genre": "Biography & Autobiography",
+        "cover_url": "http://books.google.com/books/content?id=Dg1sCQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Bad Blood: Secrets and Lies in a Silicon Valley Startup_Carreyrou, John": {
+        "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+        "author": "Carreyrou, John",
+        "genre": "True Crime",
+        "cover_url": "http://books.google.com/books/content?id=sClUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones_Clear, James": {
+        "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+        "author": "Clear, James",
+        "genre": "Self-Help",
+        "cover_url": "http://books.google.com/books/content?id=WmqyDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Hitchhiker\u2019s Guide to the Galaxy\n        (The Hitchhiker's Guide to the Galaxy, #1)_Adams, Douglas": {
+        "title": "The Hitchhiker\u2019s Guide to the Galaxy\n        (The Hitchhiker's Guide to the Galaxy, #1)",
+        "author": "Adams, Douglas",
+        "genre": "Uncategorized",
+        "cover_url": "http://books.google.com/books/content?id=xDa3ngEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Harry Potter and the Deathly Hallows\n        (Harry Potter, #7)_Rowling, J.K.": {
+        "title": "Harry Potter and the Deathly Hallows\n        (Harry Potter, #7)",
+        "author": "Rowling, J.K.",
+        "genre": "Juvenile Fiction",
+        "cover_url": "http://books.google.com/books/content?id=gCtazG4ZXlQC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Chronicles of Narnia\n        (The Chronicles of Narnia, #1-7)_Lewis, C.S.": {
+        "title": "The Chronicles of Narnia\n        (The Chronicles of Narnia, #1-7)",
+        "author": "Lewis, C.S.",
+        "genre": "Juvenile Fiction",
+        "cover_url": "http://books.google.com/books/content?id=6EIoDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Lord of the Rings_Tolkien, J.R.R.": {
+        "title": "The Lord of the Rings",
+        "author": "Tolkien, J.R.R.",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=GWorEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Little Prince_Saint-Exup\u00e9ry, Antoine de": {
+        "title": "The Little Prince",
+        "author": "Saint-Exup\u00e9ry, Antoine de",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=Tar-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "1984_Orwell, George": {
+        "title": "1984",
+        "author": "Orwell, George",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=1aIFEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Harry Potter and the Sorcerer's Stone\n        (Harry Potter, #1)_Rowling, J.K.": {
+        "title": "Harry Potter and the Sorcerer's Stone\n        (Harry Potter, #1)",
+        "author": "Rowling, J.K.",
+        "genre": "Juvenile Fiction",
+        "cover_url": "http://books.google.com/books/content?id=3YUrtAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Factfulness: Ten Reasons We're Wrong About the World \u2013 and Why Things Are Better Than You Think_Rosling, Hans": {
+        "title": "Factfulness: Ten Reasons We're Wrong About the World \u2013 and Why Things Are Better Than You Think",
+        "author": "Rosling, Hans",
+        "genre": "Business & Economics",
+        "cover_url": "http://books.google.com/books/content?id=N94sDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Why We Sleep: Unlocking the Power of Sleep and Dreams_Walker, Matthew": {
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "author": "Walker, Matthew",
+        "genre": "Science",
+        "cover_url": "http://books.google.com/books/content?id=8bSuDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change_Covey, Stephen R.": {
+        "title": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
+        "author": "Covey, Stephen R.",
+        "genre": "Character",
+        "cover_url": "http://books.google.com/books/content?id=upUxaNWSaRIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "How to Win Friends & Influence People_Carnegie, Dale": {
+        "title": "How to Win Friends & Influence People",
+        "author": "Carnegie, Dale",
+        "genre": "Business & Economics",
+        "cover_url": "http://books.google.com/books/content?id=yxfJDVXClucC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are_Stephens-Davidowitz, Seth": {
+        "title": "Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are",
+        "author": "Stephens-Davidowitz, Seth",
+        "genre": "Business & Economics",
+        "cover_url": "http://books.google.com/books/content?id=9DMoswEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "The Return of the King\n        (The Lord of the Rings, #3)_Tolkien, J.R.R.": {
+        "title": "The Return of the King\n        (The Lord of the Rings, #3)",
+        "author": "Tolkien, J.R.R.",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=dQkFLM8_5ZEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+    },
+    "The Two Towers\n        (The Lord of the Rings, #2)_Tolkien, J.R.R.": {
+        "title": "The Two Towers\n        (The Lord of the Rings, #2)",
+        "author": "Tolkien, J.R.R.",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=12e8PJ2T7sQC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "The Fellowship of the Ring\n        (The Lord of the Rings, #1)_Tolkien, J.R.R.": {
+        "title": "The Fellowship of the Ring\n        (The Lord of the Rings, #1)",
+        "author": "Tolkien, J.R.R.",
+        "genre": "Fiction",
+        "cover_url": "http://books.google.com/books/content?id=7iS1CCpHrJgC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Brisingr\n        (The Inheritance Cycle, #3)_Paolini, Christopher": {
+        "title": "Brisingr\n        (The Inheritance Cycle, #3)",
+        "author": "Paolini, Christopher",
+        "genre": "Juvenile Fiction",
+        "cover_url": "http://books.google.com/books/content?id=Ml2TEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Eldest\n        (The Inheritance Cycle, #2)_Paolini, Christopher": {
+        "title": "Eldest\n        (The Inheritance Cycle, #2)",
+        "author": "Paolini, Christopher",
+        "genre": "Uncategorized",
+        "cover_url": "http://books.google.com/books/content?id=U554fY5b4FUC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Eragon\n        (The Inheritance Cycle #1)_Paolini, Christopher": {
+        "title": "Eragon\n        (The Inheritance Cycle #1)",
+        "author": "Paolini, Christopher",
+        "genre": "Dragons",
+        "cover_url": "http://books.google.com/books/content?id=wHbNPQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "Artificial Intelligence: A Modern Approach_Russell, Stuart": {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "author": "Russell, Stuart",
+        "genre": "Uncategorized",
+        "cover_url": "http://books.google.com/books/content?id=XS9CjwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    },
+    "The Diary of a Young Girl_Frank, Anne": {
+        "title": "The Diary of a Young Girl",
+        "author": "Frank, Anne",
+        "genre": "Uncategorized",
+        "cover_url": ""
+    }
+}
